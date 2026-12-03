@@ -1,4 +1,11 @@
-# Vortex Hub 2.25.16
+# Vortex Hub 2.25.17
+
+- Gesture Android: swipe dal bordo sinistro per tornare indietro (chiude modal o torna alla schermata precedente).
+- Swipe verso il basso o verso destra sulle schede (modal/bottom sheet) per chiuderle, con feedback visivo.
+- Integrazione History API: il tasto/gesto "Indietro" di sistema (Android) chiude le schede e naviga correttamente tra le sezioni.
+- Aggiornamento cache e CSP.
+
+## 2.25.16
 
 - Poste (buoni postali e conti deposito): tasso annuo lordo anno per anno fino alla scadenza. Le righe "Anno 1, Anno 2…" si generano da data di inizio e scadenza; se lasciate vuote vale il tasso base.
 - Poste: il campo "Importo a fine scadenza" si calcola in automatico al netto (12,5% sugli interessi dei buoni, 26% sul conto deposito). Si può correggere a mano; il pulsante Auto ripristina il calcolo. Scelta tra interessi composti e semplici (automatico: composti per i buoni, semplici per il deposito).
